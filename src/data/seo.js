@@ -95,8 +95,8 @@ export const staticPages = {
     ],
   },
   '/services/website-design-development': {
-    title: 'Web Design & Modern Development | Entrain Growth Partners',
-    description: 'Custom, blazing-fast, conversion-engineered websites designed for modern digital brands. Built with clean code, technical SEO, and responsive UX.',
+    title: 'Web Development Company in Kerala | Entrain Growth Partners',
+    description: 'A web development company in Kerala building fast, conversion-focused websites with transparent pricing, real timelines, and support after launch.',
     type: 'website',
     serviceType: 'Website Design & Development',
     breadcrumb: [
