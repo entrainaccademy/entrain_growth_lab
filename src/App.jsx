@@ -48,7 +48,7 @@ const pages = {
   '/services/performance-marketing': PerformanceMarketing,
   '/services/content-marketing': ContentMarketing,
   '/services/branding-creative-design': BrandingCreativeDesign,
-  '/services/website-design-development': WebsiteDesignDevelopment,
+  '/web-development-company-kerala': WebsiteDesignDevelopment,
   '/services/marketing-strategy-consulting': MarketingStrategyConsulting,
   '/work': WorkPage,
   '/workdetails': WorkDetails,

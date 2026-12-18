@@ -198,10 +198,10 @@ export default function WebsiteDesignDevelopment({ onOpenConsultation }) {
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 sm:pt-36 pb-16 sm:pb-24">
-          <span className={eyebrow}>Web Development Company in Kerala</span>
-          <h1 className="font-display text-[clamp(2.6rem,5.6vw,5rem)] font-semibold tracking-[-0.05em] leading-[1.02] max-w-4xl">
+          <h1 className={eyebrow}>Web Development Company in Kerala</h1>
+          <p className="font-display text-[clamp(2.6rem,5.6vw,5rem)] font-semibold tracking-[-0.05em] leading-[1.02] max-w-4xl text-[#101827]">
             Websites Built to Convert — Not Just Look Good
-          </h1>
+          </p>
           <p className="mt-6 max-w-2xl text-base sm:text-lg text-[#101827]/65 leading-relaxed">
             We design and build fast, mobile-ready websites, online stores, and web applications for businesses — with transparent pricing, realistic timelines, and support that continues after launch.
           </p>

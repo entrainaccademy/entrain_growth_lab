@@ -14,6 +14,10 @@ export default {
       { source: '/services/seo/', destination: '/seo-company-in-kerala', permanent: true },
       { source: '/seo-services-in-kerala', destination: '/seo-company-in-kerala', permanent: true },
       { source: '/seo-services-in-kerala/', destination: '/seo-company-in-kerala', permanent: true },
+      { source: '/services/website-design-development', destination: '/web-development-company-kerala', permanent: true },
+      { source: '/services/website-design-development/', destination: '/web-development-company-kerala', permanent: true },
+      { source: '/services/web-design-development', destination: '/web-development-company-kerala', permanent: true },
+      { source: '/services/web-design-development/', destination: '/web-development-company-kerala', permanent: true },
     ];
   },
 };

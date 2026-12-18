@@ -19,7 +19,7 @@ const services = {
   '/services/performance-marketing': { name: 'Performance Marketing', serviceType: 'Performance marketing' },
   '/services/content-marketing': { name: 'Content Marketing', serviceType: 'Content marketing' },
   '/services/branding-creative-design': { name: 'Branding & Creative Design', serviceType: 'Branding and creative design' },
-  '/services/website-design-development': { name: 'Website Design & Development', serviceType: 'Website design and development' },
+  '/web-development-company-kerala': { name: 'Website Design & Development', serviceType: 'Website design and development' },
   '/services/marketing-strategy-consulting': { name: 'Marketing Strategy & Consulting', serviceType: 'Marketing strategy consulting' },
 };
 

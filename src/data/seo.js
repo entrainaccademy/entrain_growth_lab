@@ -94,7 +94,7 @@ export const staticPages = {
       { name: 'Branding & Creative Design', url: '/services/branding-creative-design' },
     ],
   },
-  '/services/website-design-development': {
+  '/web-development-company-kerala': {
     title: 'Web Development Company in Kerala | Entrain Growth Partners',
     description: 'A web development company in Kerala building fast, conversion-focused websites with transparent pricing, real timelines, and support after launch.',
     type: 'website',
@@ -102,7 +102,7 @@ export const staticPages = {
     breadcrumb: [
       { name: 'Home', url: '/' },
       { name: 'Services', url: '/services' },
-      { name: 'Website Design & Development', url: '/services/website-design-development' },
+      { name: 'Website Design & Development', url: '/web-development-company-kerala' },
     ],
   },
   '/services/marketing-strategy-consulting': {
@@ -237,5 +237,6 @@ export const canonicalAliases = {
   '/services/branding': '/services/branding-creative-design',
   '/services/meta-ads': '/services/performance-marketing',
   '/services/google-ads': '/services/performance-marketing',
-  '/services/web-design-development': '/services/website-design-development',
+  '/services/web-design-development': '/web-development-company-kerala',
+  '/services/website-design-development': '/web-development-company-kerala',
 };

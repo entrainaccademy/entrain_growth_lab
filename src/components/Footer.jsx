@@ -52,7 +52,7 @@ const pageCtas = {
   '/services/digital-marketing': { heading: 'Ready to grow online?', text: 'Let’s build a digital strategy that delivers measurable momentum.' },
   '/services/branding-creative-design': { heading: 'Ready to build a stronger brand?', text: 'Let’s craft a brand identity that people remember.' },
   '/services/marketing-strategy-consulting': { heading: 'Ready for a clear growth plan?', text: 'Let’s map the strategy that moves your business forward.' },
-  '/services/website-design-development': { heading: 'Ready for a website that converts?', text: 'Let’s design and build a site that works as hard as you do.' },
+  '/web-development-company-kerala': { heading: 'Ready for a website that converts?', text: 'Let’s design and build a site that works as hard as you do.' },
 };
 
 export default function Footer({ onOpenConsultation }) {

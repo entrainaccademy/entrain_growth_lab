@@ -113,7 +113,7 @@ export default function About() {
               <Link to="/services/social-media-marketing" className={inlineLink}>social media marketing</Link>,{' '}
               <Link to="/services/performance-marketing" className={inlineLink}>Meta and Google Ads</Link>,{' '}
               <Link to="/services/branding-creative-design" className={inlineLink}>branding</Link>, content marketing and{' '}
-              <Link to="/services/website-design-development" className={inlineLink}>website design</Link>, and we recommend only the mix that fits your stage and budget.
+              <Link to="/web-development-company-kerala" className={inlineLink}>website design</Link>, and we recommend only the mix that fits your stage and budget.
             </p>
           </Reveal>
         </div>
