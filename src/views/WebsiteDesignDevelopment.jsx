@@ -90,7 +90,7 @@ const proof = [
 
 /* ---------- Quote form (posts to /api/leads) ---------- */
 function QuoteForm({ id, tone = 'light' }) {
-  const [data, setData] = useState({ name: '', phone: '', projectType: 'Business Website', message: '' });
+  const [data, setData] = useState({ name: '', phone: '', projectType: 'Business Website' });
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
@@ -110,7 +110,7 @@ function QuoteForm({ id, tone = 'light' }) {
         name: data.name,
         phone: data.phone,
         service: 'Website Design & Development',
-        message: `Project type: ${data.projectType}.${data.message ? ` ${data.message}` : ''}`,
+        message: `Project type: ${data.projectType}.`,
         source: 'Website design & development landing page',
       });
       setDone(true);
@@ -157,10 +157,6 @@ function QuoteForm({ id, tone = 'light' }) {
                 <option>Website Redesign</option>
                 <option>Not sure yet</option>
               </select>
-            </div>
-            <div>
-              <label className={label} htmlFor={`${id}-msg`}>Tell us about your project</label>
-              <textarea id={`${id}-msg`} name="message" value={data.message} onChange={change} rows={3} placeholder="What does your business do, and what do you need?" className={input} />
             </div>
             {error && <p role="alert" className="text-xs text-red-600">{error}</p>}
             <button
